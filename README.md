@@ -132,6 +132,7 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 - [demo-app-g2](https://github.com/nickustinov/demo-app-g2) - Shows every Even G2 SDK feature in one reference app.
 - [even-g2-hello-world-spatial](https://github.com/tleppane/even-g2-hello-world-spatial) - Demonstrates a small spatial hello-world for the Even Hub pilot program.
 - [g2-launcher](https://github.com/genomiskdiagnostik/g2-launcher) - Provides a local app library, catalog client, and compatibility runtime for the G2.
+- [even-g2-skills](https://github.com/en-studio-labs/even-g2-skills) - Claude Code skill that plays simulated wearers through a G2 plugin in the Even Hub simulator and reports what would make them quit, labelling each finding as observed, inferred, or hardware-only.
 
 ## Protocol and Reverse Engineering
 
