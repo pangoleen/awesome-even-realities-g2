@@ -669,6 +669,7 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 - [even-terminal](https://github.com/viniciussouza/even-terminal) - Extends Even Terminal with extensible CLI integrations, including GitHub Copilot.
 - [tellurion](https://github.com/steventsvik/tellurion) - Shows a Mac terminal for AI coding agents on the G2 through a QR-paired Even Hub app.
 - [claude-fleet](https://github.com/answertree/claude-fleet) - Shows every Claude Code session on one G2 slide and takes answers from the ring.
+- [CluTerm](https://cluterm.com/glasses) - Runs Claude Code, Codex or a local model on your own computers, with voice requests, hold-to-approve and terminal sessions on the G2.
 
 ## AI and Agent Integrations
 
